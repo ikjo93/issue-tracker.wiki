@@ -5,10 +5,10 @@
 + 🙋‍♂️ ikjo(https://github.com/ikjo93)
 > 수료까지 존버하기!!
 
-+ 🙋‍♂️ 파크 ()
-> (작성 대기)
++ 🙋‍♂️ 파크 (https://github.com/healtheloper)
+> 공원아니고 주차장아닙니다
 
-+ 🙋‍♂️ Alan()
++ 🙋‍♂️ Alan(https://github.com/happyGyu)
 > 마지막 프로젝트! 빠르게 흐른 시간이 아쉬운만큼 더욱 최선을 다할 예정입니다. 이번 3주가 지난 5개월보다 값지기를..🤡 
 
 ### 🎄 Ground Rule
