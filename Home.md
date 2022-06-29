@@ -88,4 +88,4 @@ Database : MySQL
 ---
 
 ### ⭐ 데이터 베이스 ERD
-> <img src="https://user-images.githubusercontent.com/82401504/174156926-30c45c19-01ab-441b-994b-7a7714fa058e.PNG" hegiht="400" width="700">
+> <img src="https://user-images.githubusercontent.com/82401504/176441573-6f34a00e-29ad-4734-bac0-292fe9614125.png" hegiht="400" width="700">
